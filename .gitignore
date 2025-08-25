@@ -1,0 +1,28 @@
+# ============================
+# Python cache / bytecode
+# ============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ============================
+# Distribution / packaging
+# ============================
+*.egg-info/
+*.egg
+dist/
+build/
+
+# ============================
+# Logs & runtime outputs
+# ============================
+*.log
+ransom_guard/rg_events.csv
+ransom_guard/rg_events.jsonl
+
+# ============================
+# OS junk files
+# ============================
+.DS_Store
+Thumbs.db
